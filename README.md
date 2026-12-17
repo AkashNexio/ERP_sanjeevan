@@ -14,3 +14,6 @@
     Run "python -m pip install uvicorn fastapi"
 
     Run "python -m uvicorn main:app --reload"
+    Run mongoDb -  cd \ backend 
+                   npm start
+Run             -  npm run dev 
